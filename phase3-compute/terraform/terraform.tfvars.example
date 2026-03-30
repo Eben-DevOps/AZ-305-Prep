@@ -1,0 +1,9 @@
+# Copy this file to terraform.tfvars and fill in your values
+# terraform.tfvars is gitignored — never commit it
+
+subscription_id = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+location        = "eastus"
+environment     = "prod"
+cost_center     = "IT"
+
+# Add phase-specific variables below (see variables.tf in this folder)
